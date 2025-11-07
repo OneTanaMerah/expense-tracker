@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Expense Tracker</h1>
+
+    <form id="expense-form">
+      <input type="text" id="desc" placeholder="Description" required />
+      <input type="number" id="amount" placeholder="Amount (use - for expenses, + for income)" step="0.01" required />
+      <button type="submit">Add</button>
+    </form>
+
+    <section class="summary">
+      <div>Total: <span id="total">0.00</span></div>
+      <div>Count: <span id="count">0</span></div>
+      <div><button id="export">Export CSV</button></div>
+      <div><button id="clear">Clear All</button></div>
+    </section>
+
+    <ul id="list" class="list"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
