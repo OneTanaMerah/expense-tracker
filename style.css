@@ -1,0 +1,15 @@
+:root{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;}
+body{display:flex;align-items:center;justify-content:center;min-height:100vh;background:#f4f4f9;margin:0}
+.container{width:100%;max-width:480px;background:#fff;padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+h1{text-align:center;margin:0 0 12px}
+form{display:flex;gap:8px;margin-bottom:12px}
+form input{flex:1;padding:8px;border:1px solid #ddd;border-radius:6px}
+form button{padding:8px 12px;border:none;background:#2563eb;color:#fff;border-radius:6px;cursor:pointer}
+.summary{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.summary>div{background:#f7f8fb;padding:8px;border-radius:6px}
+.list{list-style:none;padding:0;margin:0;max-height:300px;overflow:auto}
+.list li{display:flex;justify-content:space-between;padding:8px;border-bottom:1px solid #eee}
+.list li .amt{font-weight:700}
+.list li.income .amt{color:green}
+.list li.expense .amt{color:#e11d48}
+.btn-small{background:transparent;border:1px solid #ddd;padding:4px 8px;border-radius:6px;cursor:pointer}
